@@ -7,7 +7,7 @@ cask "oskeyboard-pro" do
   desc "Share clipboard and files between Galaxy (OS키보드 PRO) and Mac"
   homepage "https://github.com/seungui-cloud/oskeyboard-pro-mac"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "OS키보드 PRO.app"
 
